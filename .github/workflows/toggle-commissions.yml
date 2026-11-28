@@ -1,0 +1,45 @@
+name: Toggle Commissions
+
+on:
+  workflow_dispatch:
+    inputs:
+      status:
+        description: 'Commission availability'
+        required: true
+        type: choice
+        options:
+          - open
+          - closed
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update COMMISSION_STATUS in js/data.js
+        run: |
+          if [ "${{ github.event.inputs.status }}" = "open" ]; then
+            VAL=1
+          else
+            VAL=0
+          fi
+          sed -i "s/const COMMISSION_STATUS = [01];/const COMMISSION_STATUS = ${VAL};/" js/data.js
+
+      - name: Commit change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/data.js
+          git diff --cached --quiet || git commit -m "Set commissions to ${{ github.event.inputs.status }}"
+          git push
+
+      - name: Trigger GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api repos/${{ github.repository }}/pages/builds -X POST
