@@ -1,0 +1,51 @@
+/* Fonts and theme variables */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap');
+
+:root {
+  --bg: #040913;
+  --bg-2: #08162b;
+  --bg-3: #0b2142;
+  --panel: rgba(255, 255, 255, .05);
+  --panel-2: rgba(255, 255, 255, .035);
+  --border: rgba(201, 228, 255, .12);
+  --text: #f7fbff;
+  --muted: #9eb6cf;
+  --soft: #def8ff;
+  --blue: #113EAF;
+  --cyan: #00CDF1;
+  --shadow: 0 24px 70px rgba(0, 0, 0, .36);
+  --radius: 24px;
+  --max: 1120px;
+  --mx: 50%;
+  --my: 18%;
+  --scrollGlow: 0px;
+
+  --theme-bg: #040913;
+  --theme-bg-2: #08162b;
+  --theme-bg-3: #0b2142;
+  --theme-panel: rgba(255, 255, 255, .05);
+  --theme-panel-2: rgba(255, 255, 255, .035);
+  --theme-border: rgba(201, 228, 255, .12);
+  --theme-text: #f7fbff;
+  --theme-muted: #9eb6cf;
+  --theme-soft: #def8ff;
+  --theme-blue: #113EAF;
+  --theme-cyan: #00CDF1;
+  --theme-shadow: 0 24px 70px rgba(0, 0, 0, .36);
+}
+
+body[data-commissions="closed"] {
+  --theme-bg: #111214;
+  --theme-bg-2: #17191c;
+  --theme-bg-3: #202327;
+  --theme-panel: rgba(255, 255, 255, .035);
+  --theme-panel-2: rgba(255, 255, 255, .025);
+  --theme-border: rgba(255, 255, 255, .08);
+  --theme-text: #edf0f2;
+  --theme-muted: #adb3ba;
+  --theme-soft: #d6dbe0;
+  --theme-blue: #6e7580;
+  --theme-cyan: #98a0aa;
+  --theme-shadow: 0 24px 70px rgba(0, 0, 0, .42);
+  filter: saturate(.28);
+}

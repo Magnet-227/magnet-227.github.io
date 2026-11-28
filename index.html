@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAGNET227</title>
+  <meta name="description" content="MAGNET227 — engineering design, motion, edits, and custom commissions.">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<!-- Commission status is controlled at the top of js/data.js: 1 = open, 0 = closed. -->
+<body data-commissions="open">
+  <div class="ambient"></div>
+  <div class="grid-noise"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">
+          <img src="assets/img/logo.jpg" alt="MAGNET227 logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <span class="logo-fallback">M</span>
+        </span>
+        <span>MAGNET227</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#pieces">Pieces</a>
+        <a href="#commissions">Commissions</a>
+        <a href="#links">Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="pill" id="commission-pill">Open for selected commissions</div>
+
+          <h1>
+            Design,
+            motion,
+            <span class="accent">and controlled chaos.</span>
+          </h1>
+
+          <p class="lead">
+            I’m Bienvenido Ampon Jr., also known as MAGNET227. I work between technical design and visual production —
+            from CAD concepts and structured 3D builds to edits, motion, and videos with more bite.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#commissions">Commission info</a>
+            <a class="btn btn-secondary" href="#links">Find me online</a>
+          </div>
+        </div>
+
+        <div class="hero-stack">
+          <div class="hero-panel hero-main">
+            <div class="hero-content">
+              <div class="hero-mark">
+                <div class="hero-portrait-wrap" id="hero-portrait-wrap" tabindex="0">
+                  <span class="hero-portrait-status" id="hero-portrait-status">Commissions open</span>
+                  <img class="hero-portrait" id="hero-portrait" src="assets/img/open-work-3.jpg" alt="MAGNET227 portrait">
+                  <div class="hero-speech" id="hero-speech">What?</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>What lives here</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel">
+            <h3>The overlap</h3>
+            <p>
+              I work in two lanes that overlap more than people expect: technical design and visual production.
+              One side is about form, function, and accuracy. The other is about pacing, presentation, and making an impact.
+              Whether it’s a 3D component or a high-energy edit, the goal is the same: Precision with a purpose.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Focus</h3>
+            <ul class="list">
+              <li><strong>Technical design:</strong> CAD, concept parts, 3D structures, and prototype-ready modeling.</li>
+              <li><strong>Visual work:</strong> edits, motion-heavy content, cinematic pacing, and stronger presentation.</li>
+              <li><strong>Custom projects:</strong> freelance work that needs both visual style and technical clarity.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pieces">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Selected pieces</h2>
+          </div>
+        </div>
+
+        <div class="pieces-grid">
+          <article class="piece feature modal-trigger" id="prototype-card" data-modal="prototype" role="button" tabindex="0" aria-controls="work-modal" aria-haspopup="dialog">
+            <div class="thumb">
+              <div class="thumb-surface"></div>
+              <div class="thumb-lines"></div>
+              <div class="thumb-orb"></div>
+              <div class="thumb-label">CAD / Design</div>
+            </div>
+            <div class="piece-copy">
+              <div class="micro">Featured build</div>
+              <h3>CAD / Design project samples</h3>
+              <span class="open-proof">Click to view proof</span>
+            </div>
+          </article>
+
+          <article class="piece side1 modal-trigger" id="motion-card" data-modal="motion" role="button" tabindex="0" aria-controls="work-modal" aria-haspopup="dialog">
+            <div class="thumb">
+              <div class="thumb-surface thumb-surface--motion"></div>
+              <div class="thumb-lines thumb-lines--motion"></div>
+              <div class="thumb-label">Video / Edit</div>
+            </div>
+            <div class="piece-copy">
+              <div class="micro">Motion</div>
+              <h3>High-impact edit frame</h3>
+              <span class="open-proof">Under construction</span>
+            </div>
+          </article>
+
+          <article class="piece side2 modal-trigger" id="commission-card" data-modal="commission" role="button" tabindex="0" aria-controls="work-modal" aria-haspopup="dialog">
+            <div class="thumb">
+              <div class="thumb-surface thumb-surface--commission"></div>
+              <div class="thumb-lines thumb-lines--commission"></div>
+              <div class="thumb-label">Custom</div>
+            </div>
+            <div class="piece-copy">
+              <div class="micro">Commission</div>
+              <h3>Hybrid project sample</h3>
+              <span class="open-proof">Under construction</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="commissions">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="commissions-heading">Work with me</h2>
+          </div>
+        </div>
+
+        <div class="commission-box">
+          <p id="commissions-copy">I’m open to custom work in engineering design, 3D modeling, video editing, and mixed creative projects. Rates, turnaround, and scope depend on the request. The best way to start is to send a short message with your idea, references, expected deliverables, and your target deadline.</p>
+
+          <div class="process" id="commissions-process">
+            <span><span class="step-num">1</span>Send the idea</span>
+            <span><span class="step-num">2</span>Share references</span>
+            <span><span class="step-num">3</span>Get scope + rate</span>
+            <span><span class="step-num">4</span>Start the build</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="links">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Find me</h2>
+          </div>
+        </div>
+
+        <div class="links-grid">
+          <a class="link-card" href="https://www.youtube.com/@Magnet_227" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="6" width="19" height="12" rx="4"></rect>
+              <path d="M10 9.2L15.5 12L10 14.8V9.2Z" fill="currentColor" stroke="none"></path>
+            </svg>
+            <span class="label">YouTube</span>
+          </a>
+
+          <a class="link-card" href="https://www.tiktok.com/@user3159445648826" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 4v9.2a4.2 4.2 0 1 1-4.2-4.2"></path>
+              <path d="M14 4c.8 2 2.3 3.4 4.7 3.8"></path>
+            </svg>
+            <span class="label">TikTok</span>
+          </a>
+
+          <a class="link-card" href="https://www.instagram.com/magnet_227/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.3" cy="6.7" r="1"></circle>
+            </svg>
+            <span class="label">Instagram</span>
+          </a>
+
+          <a class="link-card" href="https://x.com/Magnet227" target="_blank" rel="noopener" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 5.8c-.7.3-1.5.5-2.3.6.8-.5 1.4-1.2 1.7-2.1-.8.5-1.7.8-2.6 1A4 4 0 0 0 12 8.3c0 .3 0 .6.1.9-3.3-.2-6.2-1.8-8.2-4.3-.3.6-.5 1.2-.5 1.9 0 1.4.7 2.6 1.8 3.3-.6 0-1.2-.2-1.8-.5 0 0 0 .1 0 .1 0 1.9 1.3 3.4 3.1 3.8-.3.1-.7.1-1 .1-.2 0-.5 0-.7-.1.5 1.5 1.9 2.6 3.6 2.6A8.1 8.1 0 0 1 3 18.4 11.5 11.5 0 0 0 9.3 20c7.5 0 11.6-6.3 11.6-11.7v-.5c.8-.5 1.5-1.2 2.1-2z"></path>
+            </svg>
+            <span class="label">X</span>
+          </a>
+
+          <a class="link-card" href="https://web.facebook.com/magnet227" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M14.2 8.7V6.8c0-.9.3-1.4 1.5-1.4h1.7V2.2C16.6 2.1 15.7 2 14.7 2c-2.8 0-4.7 1.7-4.7 4.8v1.9H7v3.6h3V22h3.8v-9.7h3l.5-3.6h-3.1Z"
+              />
+            </svg>
+            <span class="label">Facebook</span>
+          </a>
+
+          <a class="link-card" href="mailto:bienvenido.ampon7@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5.5" width="18" height="13" rx="2"></rect>
+              <path d="M4 7l8 6 8-6"></path>
+            </svg>
+            <span class="label">Email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-card">
+        <p>© <span id="year">2026</span> MAGNET227. Built as a focused personal hub.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="work-modal" id="work-modal" aria-hidden="true">
+    <div class="work-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="work-modal-title">
+      <button class="work-modal-close" type="button" id="close-work-modal" aria-label="Close">×</button>
+      <h3 id="work-modal-title"></h3>
+      <p id="work-modal-description"></p>
+      <div class="work-modal-body" id="work-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
