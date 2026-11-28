@@ -4,7 +4,7 @@
   1 = open commissions
   0 = closed commissions
 */
-const COMMISSION_STATUS = 1;
+const COMMISSION_STATUS = 0;
 
 // Portfolio modals, portrait sets, and commission text
 window.MAGNET_DATA = {
