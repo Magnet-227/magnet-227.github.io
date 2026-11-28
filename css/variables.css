@@ -47,5 +47,13 @@ body[data-commissions="closed"] {
   --theme-blue: #6e7580;
   --theme-cyan: #98a0aa;
   --theme-shadow: 0 24px 70px rgba(0, 0, 0, .42);
+  
+}
+
+body[data-commissions="closed"] .site-header,
+body[data-commissions="closed"] main,
+body[data-commissions="closed"] .footer,
+body[data-commissions="closed"] .work-modal-dialog {
   filter: saturate(.28);
+
 }
