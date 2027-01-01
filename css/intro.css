@@ -1,0 +1,275 @@
+/* Oswald Bold, subset for the opening title. License below. */
+@font-face {
+  font-family: 'Hub Display';
+  src: url(data:font/woff;base64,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) format('woff');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+/* V3 opening poster */
+body[data-commissions="closed"] main { filter: none; }
+body[data-commissions="closed"] main > section:not(.intro-banner) { filter: saturate(.28); }
+.site-header { background: #091221; border: 0; }
+body[data-commissions="closed"] .site-header { filter: none; }
+.nav a { color: #c6d4e5; }
+.nav a:hover, .nav a:focus-visible { color: #67e2ff; }
+.intro-banner {
+  --ink: #56dbff;
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100vh - 72px);
+  min-height: calc(100svh - 72px);
+  display: grid;
+  place-items: center;
+  padding: clamp(4rem, 9vh, 8rem) 0;
+  overflow: hidden;
+  color: #f8fbff;
+  background:
+    radial-gradient(ellipse at 50% 34%, #153e72 0%, transparent 65%),
+    linear-gradient(120deg,#08172b,#0d2649 50%,#051426);
+}
+body[data-commissions="closed"] .intro-banner {
+  background:
+    radial-gradient(ellipse at 52% 38%, #163654 0%, transparent 68%),
+    linear-gradient(120deg,#081321,#0d2035 54%,#071322);
+}
+.intro-banner::before, .intro-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.intro-banner::before {
+  background-image: linear-gradient(#85c5ff12 1px,transparent 1px),
+    linear-gradient(90deg,#85c5ff12 1px,transparent 1px);
+  background-position: center;
+  background-size: 44px 44px;
+  mask-image: linear-gradient(90deg,#000 0%,#0006 45%,#000 100%);
+}
+.intro-banner::after {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23grain)' opacity='.6' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+  opacity: .14;
+}
+.torn-edge {
+  width: 100%;
+  height: clamp(20px, 2.5vw, 46px);
+  position: absolute;
+  left: 0;
+  fill: #091221;
+  filter: drop-shadow(0 2px 0 #5495c688);
+}
+.edge-top { top: -1px; }
+.edge-bottom { bottom: -1px; transform: rotate(180deg); fill: var(--theme-bg); }
+.intro-inner {
+  width: min(90%, 1120px);
+  text-align: center;
+  position: relative;
+}
+.intro-headline-wrap { position: relative; }
+.intro-title {
+  position: relative;
+  font-family: 'Hub Display', Impact, 'Arial Narrow', sans-serif;
+  font-size: min(12.6vw, 18svh, 10rem);
+  font-weight: 700;
+  margin: 0;
+  max-width: none;
+  line-height: 1.06;
+  letter-spacing: -.025em;
+  text-shadow: 0 .055em .2em #020a1877;
+}
+.intro-line { display: block; }
+.intro-line + .intro-line { margin-top: .03em; }
+.intro-not {
+  position: relative;
+  display: inline-block;
+  margin: 0 .075em;
+  color: var(--ink);
+}
+.intro-not svg {
+  position: absolute;
+  width: 126%;
+  height: 114%;
+  left: -13%;
+  top: 2%;
+  transform: rotate(-6deg);
+  pointer-events: none;
+}
+.flight {
+  position: absolute;
+  top: -11%;
+  left: 77%;
+  width: 25%;
+  color: #80dffd;
+  transform: rotate(-6deg);
+}
+.intro-bottom {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: clamp(20px, 3.6vh, 40px);
+  margin-top: clamp(32px, 5vh, 64px);
+}
+.intro-bio {
+  margin: 0;
+  max-width: 59ch;
+  color: #d0def0;
+  line-height: 1.6;
+  font-size: clamp(1rem, 1.25vw, 1.15rem);
+  text-wrap: balance;
+}
+.intro-bio strong { color: #fff; }
+.intro-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 26px;
+  min-height: 52px;
+  border-radius: 100px;
+  background: var(--ink);
+  color: #061b30;
+  font-weight: 800;
+  box-shadow: 0 6px 30px #00cdf12b;
+  transition: transform .2s, background .2s;
+}
+.intro-scroll:hover { background: #a3efff; transform: translateY(-2px); }
+.intro-scroll-arrow { font-size: 1.35rem; }
+.hero h2 {
+  margin: 0 0 16px;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: .98;
+  letter-spacing: -.06em;
+  max-width: 10ch;
+}
+.hero:focus { outline: none; }
+.hero-mark, .hero-portrait-wrap { min-width: 0; min-height: 0; }
+.hero-portrait { position: absolute; inset: 0; }
+.hero-speech { z-index: 1; }
+.cad-preview { width: 100%; height: 100%; object-fit: cover; position: relative; z-index: 1; }
+.btn-primary { color: #071321; background: #92dfff; }
+body[data-commissions="closed"] .btn-primary { background: #d5e4f2; }
+@media (max-width: 980px) {
+  .hero h2 { max-width: 16ch; }
+  .hero-stack { width: min(100%, 540px); justify-self: center; }
+}
+@media (max-width: 720px) {
+  .header-inner { align-items: center; gap: 4px; padding: 10px 0 4px; }
+  .brand-mark { width: 36px; height: 36px; }
+  .nav { justify-content: space-between; column-gap: 8px; }
+  .nav a { font-size: clamp(.8rem, 3.5vw, .94rem); }
+  .intro-banner { min-height: calc(100svh - 92px); }
+  .intro-title { font-size: min(17.8vw, 13svh); }
+  .intro-inner { width: 92%; }
+  .intro-bio { max-width: 95%; }
+  .flight { width: 37%; top: -24%; left: 66%; }
+  .intro-headline-wrap { margin-top: 8vw; }
+  .intro-scroll { min-height: 48px; }
+}
+@media (max-width: 420px) {
+  .hero h2 { font-size: clamp(2.2rem, 10vw, 2.8rem); }
+  .nav { justify-content: space-evenly; }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .intro-title { font-size: min(10vw, 17svh); }
+  .intro-banner { padding: 40px 0; }
+  .intro-headline-wrap { margin-top: 0; }
+  .intro-bottom { gap: 15px; margin-top: 18px; }
+  .flight { width: 18%; left: 79%; top: -5%; }
+}
+
+/*
+Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+*/
