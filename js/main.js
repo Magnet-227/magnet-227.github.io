@@ -2,6 +2,7 @@
 document.getElementById('year').textContent = new Date().getFullYear();
 
 const root = document.documentElement;
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const {
   commissionStatus: rawStatus,
   modalContent,
@@ -12,7 +13,7 @@ const {
 
 // Smooth anchor scrolling & section highlight glow
 function glowSection(section) {
-  if (!section) return;
+  if (!section || reducedMotion.matches) return;
 
   section.classList.remove('is-glowing');
   void section.offsetWidth;
@@ -24,6 +25,7 @@ function glowSection(section) {
 }
 
 function glowHeroImage() {
+  if (reducedMotion.matches) return;
   const heroImage = document.querySelector('.hero-mark');
   const heroPortrait = document.querySelector('.hero-portrait-wrap');
 
@@ -48,11 +50,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
     const target = document.querySelector(targetId);
     if (!target) return;
 
-    e.preventDefault();
-    target.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start'
-    });
+    // Keep native fragment navigation and browser history.
 
     if (targetId === '#top') {
       setTimeout(glowHeroImage, 450);
@@ -64,6 +62,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
 // Ambient cursor glow
 window.addEventListener('mousemove', (e) => {
+  if (reducedMotion.matches) return;
   root.style.setProperty('--mx', e.clientX + 'px');
   root.style.setProperty('--my', e.clientY + 'px');
 });
@@ -75,10 +74,15 @@ const workModalDescription = document.getElementById('work-modal-description');
 const workModalBody = document.getElementById('work-modal-body');
 const closeWorkModalBtn = document.getElementById('close-work-modal');
 
-function openWorkModal(key) {
+let modalOpener = null;
+const dialog = workModal.querySelector('.work-modal-dialog');
+const background = [...document.querySelectorAll('.site-header, main, .footer')];
+
+function openWorkModal(key, opener) {
   const content = modalContent[key];
   if (!content) return;
 
+  modalOpener = opener || document.activeElement;
   workModalTitle.textContent = content.title;
   workModalDescription.textContent = content.description;
   workModalBody.innerHTML = content.body;
@@ -86,9 +90,14 @@ function openWorkModal(key) {
   workModal.classList.add('is-open');
   workModal.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
+  dialog.scrollTop = 0;
+  closeWorkModalBtn.focus({ preventScroll: true });
+  background.forEach(element => { element.inert = true; });
 }
 
 function closeWorkModal() {
+  background.forEach(element => { element.inert = false; });
+  if (modalOpener) modalOpener.focus({ preventScroll: true });
   workModal.classList.remove('is-open');
   workModal.setAttribute('aria-hidden', 'true');
   workModalBody.innerHTML = '';
@@ -97,13 +106,13 @@ function closeWorkModal() {
 
 document.querySelectorAll('.modal-trigger').forEach(card => {
   card.addEventListener('click', () => {
-    openWorkModal(card.dataset.modal);
+    openWorkModal(card.dataset.modal, card);
   });
 
   card.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      openWorkModal(card.dataset.modal);
+      openWorkModal(card.dataset.modal, card);
     }
   });
 });
@@ -117,8 +126,23 @@ workModal.addEventListener('click', (e) => {
 });
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && workModal.classList.contains('is-open')) {
+  if (!workModal.classList.contains('is-open')) return;
+  // Let the browser handle Escape while the video is fullscreen.
+  if (document.fullscreenElement || document.webkitFullscreenElement) return;
+  if (e.key === 'Escape') {
+    e.preventDefault();
     closeWorkModal();
+  } else if (e.key === 'Tab') {
+    const controls = [...dialog.querySelectorAll('button, a[href], video[controls], [tabindex="0"]')];
+    const first = controls[0];
+    const last = controls[controls.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
   }
 });
 
