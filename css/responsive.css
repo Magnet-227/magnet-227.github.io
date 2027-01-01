@@ -30,6 +30,16 @@
   .header-inner {
     flex-direction: column;
     align-items: flex-start;
+    gap: 8px;
+  }
+
+  .nav {
+    width: 100%;
+    gap: 4px 14px;
+  }
+
+  .nav a {
+    padding: 10px 0;
   }
 
   .hero {
@@ -61,7 +71,8 @@
   }
 
   .link-card .label {
-    font-size: .72rem;
+    font-size: .875rem;
+    overflow-wrap: anywhere;
   }
 
   .modal-media-grid,
@@ -69,8 +80,12 @@
     grid-template-columns: 1fr;
   }
 
+  .work-modal {
+    padding: 10px;
+  }
+
   .work-modal-dialog {
-    padding: 20px;
+    padding: 16px;
   }
 
   .process {
@@ -96,5 +111,24 @@
     left: 12px;
     top: 12px;
     font-size: .72rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process { grid-template-columns: 1fr; }
+  h1 { font-size: clamp(2.2rem, 10vw, 2.8rem); }
+  .hero-main { padding: 12px; }
+  .hero-portrait-status { font-size: .65rem; }
+  .hero-speech { top: auto; bottom: 12px; }
+  .work-modal h3 { font-size: 1.35rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

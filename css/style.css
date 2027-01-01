@@ -344,7 +344,7 @@ h1 {
 
 .hero-stack {
   position: relative;
-  min-height: 620px;
+  min-height: 0;
 }
 
 .hero-panel {
@@ -355,7 +355,8 @@ h1 {
 }
 
 .hero-main {
-  inset: 0 0 0 0;
+  position: relative;
+  inset: auto;
   padding: 22px;
   background: linear-gradient(180deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .04));
   border: 1px solid rgba(255, 255, 255, .12);
@@ -660,7 +661,7 @@ section.is-glowing .link-card {
   transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
 }
 
-.piece:hover {
+.piece.modal-trigger:hover {
   transform: translateY(-5px);
   border-color: rgba(0, 205, 241, .26);
   box-shadow: 0 18px 42px rgba(0, 0, 0, .28);
@@ -979,7 +980,9 @@ section.is-glowing .link-card {
 .work-modal-dialog {
   width: min(980px, 100%);
   max-height: 90vh;
+  max-height: 90dvh;
   overflow: auto;
+  overscroll-behavior: contain;
   padding: 24px;
   border-radius: 28px;
   background: linear-gradient(180deg, rgba(10, 21, 40, .98), rgba(9, 28, 52, .96));
@@ -1008,6 +1011,7 @@ section.is-glowing .link-card {
 
 .work-modal h3 {
   margin: 0 0 10px;
+  padding-right: 48px;
   font-size: 1.8rem;
 }
 
@@ -1036,7 +1040,7 @@ section.is-glowing .link-card {
   border: 1px solid rgba(255, 255, 255, .08);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
 }
 
@@ -1092,24 +1096,55 @@ section.is-glowing .link-card {
 
 .modal-media-card.wide img {
   aspect-ratio: 16 / 10;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .modal-media-card.tall img {
   aspect-ratio: 3 / 4;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .modal-media-card.landscape img {
   aspect-ratio: 16 / 9;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .modal-media-card.vertical-video video {
-  aspect-ratio: 9 / 16;
-  object-fit: cover;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
   max-height: 560px;
   margin: 0 auto;
+  background: #000;
+}
+
+/* Preserve the whole video frame when native fullscreen is active. */
+.modal-media-card video:fullscreen {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  background: #000;
+}
+
+.modal-media-card video:-webkit-full-screen {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  background: #000;
 }
 
 .under-construction {
@@ -1179,3 +1214,11 @@ section.is-glowing .link-card {
   color: var(--theme-cyan);
   font-weight: 800;
 }
+
+/* Keyboard focus and upcoming portfolio entries */
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--theme-cyan);
+  outline-offset: 3px;
+}
+.piece.is-upcoming .open-proof { color: var(--theme-muted); }
+.modal-project-grid { align-items: start; }
