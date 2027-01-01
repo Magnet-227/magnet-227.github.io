@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MAGNET227</title>
+  <title>MAGNET227 — CAD, motion &amp; custom projects</title>
+  <link rel="icon" href="assets/img/logo.jpg">
   <meta name="description" content="MAGNET227 — engineering design, motion, edits, and custom commissions.">
 
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/style.css?v=20270102">
   <link rel="stylesheet" href="css/responsive.css?v=20270102">
+  <link rel="stylesheet" href="css/intro.css?v=3">
 </head>
 
 <!-- Commission status is controlled at the top of js/data.js: 1 = open, 0 = closed. -->
-<body data-commissions="open">
+<body data-commissions="closed" id="top">
   <div class="ambient"></div>
   <div class="grid-noise"></div>
 
@@ -20,13 +22,14 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top">
         <span class="brand-mark">
-          <img src="assets/img/logo.jpg" alt="MAGNET227 logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <img src="assets/img/logo.jpg" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
           <span class="logo-fallback">M</span>
         </span>
         <span>MAGNET227</span>
       </a>
 
-      <nav class="nav">
+      <nav class="nav" aria-label="Main">
+        <a href="#hero">Hub</a>
         <a href="#about">About</a>
         <a href="#pieces">Pieces</a>
         <a href="#commissions">Commissions</a>
@@ -35,21 +38,64 @@
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main>
+    <!-- Full-screen Opening Statement Banner -->
+    <section class="intro-banner" aria-labelledby="intro-title">
+      <svg class="torn-edge edge-top" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,0 0,18 3,15 6,18 8,20 11,23 14,23 17,25 20,25 22,24 25,27 28,26 31,24 34,22 37,23 39,27 42,27 45,24 48,25 51,25 53,26 56,23 59,23 62,23 65,27 68,28 70,24 73,25 76,27 79,25 82,26 84,23 87,20 90,20 93,20 96,21 98,23 101,29 104,30 107,32 110,33 112,30 115,33 118,32 121,30 124,30 127,33 129,31 132,31 135,32 138,30 141,32 143,30 146,28 149,29 152,29 155,27 158,29 160,30 163,33 166,32 169,31 172,33 174,34 177,31 180,31 183,30 186,28 188,30 191,29 194,26 197,27 200,30 202,28 205,28 208,27 211,31 214,33 217,33 219,30 222,32 225,29 228,26 231,26 233,24 236,26 239,23 242,23 245,26 248,25 250,27 253,26 256,25 259,22 262,21 264,17 267,15 270,18 273,17 276,20 278,20 281,24 284,24 287,27 290,27 292,27 295,24 298,24 301,25 304,25 307,25 309,26 312,26 315,27 318,29 321,26 323,28 326,27 329,25 332,25 335,24 338,27 340,26 343,22 346,24 349,24 352,26 354,24 357,24 360,25 363,28 366,29 368,26 371,26 374,26 377,26 380,28 382,29 385,29 388,27 391,29 394,30 397,30 399,32 402,31 405,30 408,28 411,30 413,30 416,31 419,35 422,35 425,33 428,31 430,30 433,31 436,33 439,35 442,33 444,35 447,34 450,33 453,35 456,33 458,38 461,38 464,37 467,35 470,37 472,36 475,38 478,36 481,36 484,34 487,32 489,34 492,36 495,36 498,34 501,32 503,32 506,31 509,33 512,31 515,28 518,26 520,24 523,24 526,23 529,20 532,20 534,24 537,25 540,24 543,22 546,21 548,20 551,21 554,18 557,17 560,18 562,18 565,16 568,15 571,14 574,16 577,19 579,20 582,17 585,17 588,16 591,16 593,16 596,15 599,14 602,16 605,16 608,14 610,13 613,13 616,14 619,12 622,17 624,17 627,17 630,17 633,18 636,20 638,18 641,18 644,19 647,18 650,17 652,14 655,12 658,13 661,13 664,15 667,13 669,15 672,18 675,21 678,19 681,21 683,25 686,24 689,20 692,18 695,20 698,19 700,21 703,22 706,19 709,17 712,21 714,21 717,20 720,19 723,21 726,24 728,23 731,25 734,28 737,28 740,27 742,26 745,23 748,22 751,25 754,24 757,23 759,24 762,23 765,28 768,27 771,26 773,23 776,22 779,21 782,22 785,25 788,25 790,25 793,28 796,26 799,27 802,27 804,23 807,24 810,20 813,18 816,18 818,19 821,17 824,20 827,19 830,17 832,16 835,14 838,15 841,15 844,12 847,11 849,12 852,10 855,9 858,9 861,12 863,14 866,12 869,14 872,13 875,11 878,8 880,10 883,7 886,8 889,8 892,8 894,11 897,7 900,8 903,5 906,2 908,2 911,2 914,2 917,2 920,2 922,2 925,2 928,2 931,2 934,2 937,2 939,4 942,3 945,3 948,4 951,7 953,9 956,9 959,12 962,11 965,10 968,7 970,6 973,5 976,4 979,4 982,7 984,9 987,12 990,10 993,7 996,8 998,6 1001,6 1004,10 1007,9 1010,7 1012,10 1015,8 1018,5 1021,3 1024,5 1027,4 1029,2 1032,2 1035,2 1038,2 1041,6 1043,4 1046,5 1049,6 1052,8 1055,11 1058,13 1060,9 1063,10 1066,8 1069,11 1072,9 1074,8 1077,12 1080,13 1083,13 1086,12 1088,14 1091,18 1094,20 1097,20 1100,18 1102,16 1105,14 1108,17 1111,15 1114,15 1117,11 1119,10 1122,13 1125,11 1128,9 1131,8 1133,7 1136,9 1139,10 1142,13 1145,10 1148,12 1150,13 1153,11 1156,11 1159,12 1162,11 1164,10 1167,10 1170,11 1173,14 1176,16 1178,16 1181,16 1184,14 1187,16 1190,12 1192,12 1195,10 1198,10 1201,8 1204,7 1207,8 1209,9 1212,6 1215,7 1218,3 1221,2 1223,2 1226,2 1229,3 1232,6 1235,4 1238,6 1240,7 1243,13 1246,13 1249,12 1252,14 1254,18 1257,18 1260,17 1263,19 1266,19 1268,20 1271,19 1274,20 1277,20 1280,20 1282,16 1285,12 1288,13 1291,14 1294,16 1297,21 1299,22 1302,21 1305,24 1308,23 1311,23 1313,20 1316,20 1319,19 1322,16 1325,17 1328,17 1330,19 1333,20 1336,25 1339,26 1342,25 1344,27 1347,27 1350,25 1353,22 1356,21 1358,18 1361,17 1364,17 1367,19 1370,18 1372,17 1375,17 1378,15 1381,16 1384,19 1387,19 1389,18 1392,18 1395,21 1398,17 1401,14 1403,13 1406,14 1409,11 1412,12 1415,15 1418,14 1420,13 1423,17 1426,19 1429,18 1432,18 1434,16 1437,19 1440,20 1440,0" />
+      </svg>
+
+      <div class="intro-inner">
+        <div class="intro-headline-wrap">
+          <svg class="flight" viewBox="0 0 310 190" fill="none" aria-hidden="true">
+            <path d="M300 178C240 183 166 174 156 133C149 96 202 99 186 132C163 176 91 138 145 72" stroke="currentColor" stroke-width="2.3" stroke-dasharray="7 8" stroke-linecap="round"/>
+            <g stroke="#8ce8ff" stroke-width="2" stroke-linejoin="round">
+              <path d="M115 36L227 7L177 90L159 63L142 80L144 53Z" fill="#cbf3ff"/>
+              <path d="M144 53L227 7L159 63L142 80Z" fill="#409ec8"/>
+              <path d="M152 58L142 80L159 63Z" fill="#155078"/>
+              <path d="M152 58L227 7L177 90Z" fill="#86dbfa"/>
+            </g>
+          </svg>
+          <h1 class="intro-title" id="intro-title">
+            <span class="intro-line">I AM <span class="intro-not">NOT<svg viewBox="0 0 300 184" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+              <path d="M246 14C170 -2 12 39 9 106C6 179 190 193 270 126C331 75 252 1 106 25" stroke-width="6"/>
+              <path d="M222 9C127 4 -4 65 16 122C35 174 189 176 260 134" stroke-width="2.5"/>
+            </svg></span> A</span>
+            <span class="intro-line">WEB DEVELOPER</span>
+          </h1>
+        </div>
+
+        <div class="intro-bottom">
+          <p class="intro-bio">
+            I’m <strong>Bienvenido Ampon Jr.</strong> (MAGNET227), a 4th-year Aeronautical Engineering student. I build 3D CAD prototypes, edit videos, and make custom tools. I coded this hub from scratch anyway.
+          </p>
+
+          <a class="intro-scroll" href="#hero" aria-label="Enter hub">
+            <span>Enter hub</span>
+            <span class="intro-scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <svg class="torn-edge edge-bottom" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,0 0,18 3,15 6,14 8,16 11,14 14,11 17,10 20,9 22,12 25,11 28,6 31,6 34,7 37,6 39,10 42,10 45,7 48,7 51,9 53,8 56,9 59,8 62,10 65,7 68,8 70,8 73,11 76,12 79,12 82,12 84,14 87,10 90,10 93,9 96,5 98,7 101,6 104,5 107,5 110,4 112,5 115,9 118,12 121,10 124,13 127,12 129,9 132,8 135,11 138,8 141,8 143,12 146,12 149,13 152,12 155,15 158,15 160,17 163,15 166,15 169,14 172,14 174,14 177,14 180,15 183,13 186,14 188,18 191,17 194,13 197,11 200,11 202,11 205,14 208,14 211,14 214,13 217,14 219,11 222,12 225,15 228,11 231,11 233,9 236,10 239,10 242,11 245,11 248,10 250,10 253,8 256,8 259,11 262,14 264,13 267,11 270,9 273,13 276,14 278,13 281,12 284,12 287,9 290,7 292,7 295,7 298,7 301,8 304,9 307,10 309,7 312,8 315,5 318,5 321,6 323,7 326,9 329,12 332,12 335,9 338,10 340,7 343,5 346,7 349,6 352,4 354,8 357,9 360,7 363,6 366,5 368,2 371,2 374,2 377,2 380,2 382,2 385,2 388,2 391,2 394,2 397,2 399,2 402,2 405,2 408,2 411,2 413,2 416,2 419,2 422,2 425,3 428,9 430,9 433,8 436,7 439,7 442,10 444,9 447,8 450,9 453,8 456,4 458,5 461,6 464,7 467,7 470,7 472,9 475,7 478,6 481,6 484,7 487,9 489,8 492,9 495,7 498,8 501,12 503,13 506,11 509,12 512,9 515,10 518,12 520,12 523,16 526,14 529,14 532,11 534,10 537,10 540,12 543,8 546,9 548,8 551,11 554,11 557,9 560,9 562,12 565,13 568,17 571,17 574,18 577,19 579,20 582,20 585,20 588,24 591,23 593,22 596,19 599,16 602,16 605,12 608,11 610,11 613,10 616,13 619,12 622,12 624,12 627,12 630,15 633,14 636,17 638,20 641,19 644,21 647,20 650,21 652,21 655,22 658,22 661,24 664,25 667,25 669,21 672,21 675,22 678,18 681,17 683,15 686,14 689,14 692,17 695,17 698,16 700,17 703,14 706,12 709,11 712,12 714,9 717,9 720,11 723,13 726,11 728,11 731,16 734,12 737,14 740,16 742,14 745,16 748,16 751,15 754,17 757,20 759,22 762,24 765,24 768,25 771,23 773,20 776,20 779,19 782,21 785,19 788,19 790,18 793,15 796,17 799,16 802,18 804,21 807,23 810,21 813,20 816,16 818,13 821,11 824,10 827,11 830,10 832,10 835,11 838,8 841,8 844,4 847,7 849,7 852,7 855,6 858,8 861,10 863,13 866,12 869,15 872,14 875,14 878,14 880,15 883,12 886,9 889,9 892,12 894,14 897,12 900,11 903,10 906,10 908,11 911,15 914,18 917,17 920,17 922,17 925,21 928,22 931,22 934,20 937,15 939,14 942,12 945,14 948,17 951,16 953,14 956,13 959,11 962,12 965,10 968,9 970,12 973,14 976,15 979,13 982,12 984,15 987,13 990,14 993,10 996,12 998,12 1001,14 1004,14 1007,16 1010,16 1012,19 1015,14 1018,12 1021,12 1024,11 1027,13 1029,12 1032,11 1035,10 1038,9 1041,8 1043,9 1046,5 1049,8 1052,8 1055,7 1058,9 1060,11 1063,8 1066,10 1069,11 1072,15 1074,17 1077,17 1080,21 1083,16 1086,16 1088,12 1091,12 1094,15 1097,14 1100,11 1102,12 1105,12 1108,12 1111,13 1114,16 1117,14 1119,12 1122,12 1125,13 1128,14 1131,16 1133,16 1136,16 1139,15 1142,11 1145,13 1148,11 1150,12 1153,13 1156,15 1159,16 1162,21 1164,22 1167,24 1170,22 1173,20 1176,21 1178,20 1181,23 1184,24 1187,20 1190,24 1192,25 1195,22 1198,24 1201,23 1204,19 1207,17 1209,16 1212,15 1215,18 1218,20 1221,21 1223,18 1226,19 1229,20 1232,21 1235,25 1238,25 1240,25 1243,25 1246,27 1249,27 1252,23 1254,20 1257,21 1260,20 1263,20 1266,17 1268,18 1271,16 1274,16 1277,14 1280,17 1282,19 1285,17 1288,19 1291,19 1294,13 1297,14 1299,11 1302,11 1305,15 1308,13 1311,12 1313,15 1316,15 1319,18 1322,20 1325,21 1328,21 1330,24 1333,26 1336,24 1339,25 1342,26 1344,26 1347,27 1350,28 1353,31 1356,32 1358,33 1361,30 1364,31 1367,31 1370,28 1372,25 1375,29 1378,29 1381,30 1384,27 1387,32 1389,33 1392,31 1395,31 1398,28 1401,28 1403,25 1406,23 1409,23 1412,19 1415,20 1418,21 1420,20 1423,17 1426,17 1429,16 1432,17 1434,21 1437,23 1440,20 1440,0" />
+      </svg>
+    </section>
+
+    <!-- Main Hero Hub -->
+    <section class="hero" id="hero" tabindex="-1">
       <div class="wrap hero-grid">
         <div>
-          <div class="pill" id="commission-pill">Open for selected commissions</div>
+          <div class="pill" id="commission-pill">Closed for commissions</div>
 
-          <h1>
+          <h2>
             Design,
             motion,
             <span class="accent">and controlled chaos.</span>
-          </h1>
+          </h2>
 
           <p class="lead">
-            I’m Bienvenido Ampon Jr., also known as MAGNET227. I work between technical design and visual production —
-            from CAD concepts and structured 3D builds to edits, motion, and videos with more bite.
+            I turn sketches into 3D models and printed parts. When I’m away from CAD, I work on video edits and motion graphics.
           </p>
 
           <div class="hero-actions">
@@ -63,8 +109,8 @@
             <div class="hero-content">
               <div class="hero-mark">
                 <div class="hero-portrait-wrap" id="hero-portrait-wrap" tabindex="0">
-                  <span class="hero-portrait-status" id="hero-portrait-status">Commissions open</span>
-                  <img class="hero-portrait" id="hero-portrait" src="assets/img/open-work-3.jpg" alt="MAGNET227 portrait">
+                  <span class="hero-portrait-status" id="hero-portrait-status">Commissions closed</span>
+                  <img class="hero-portrait" id="hero-portrait" src="assets/img/closed-sleep-3.jpg" alt="MAGNET227 portrait">
                   <div class="hero-speech" id="hero-speech">What?</div>
                 </div>
               </div>
@@ -115,9 +161,7 @@
         <div class="pieces-grid">
           <article class="piece feature modal-trigger" id="prototype-card" data-modal="prototype" role="button" tabindex="0" aria-controls="work-modal" aria-haspopup="dialog">
             <div class="thumb">
-              <div class="thumb-surface"></div>
-              <div class="thumb-lines"></div>
-              <div class="thumb-orb"></div>
+              <img class="cad-preview" src="assets/img/cad-project-1-a.jpg" alt="Exploded view of the compound machine" loading="lazy">
               <div class="thumb-label">CAD / Design</div>
             </div>
             <div class="piece-copy">
@@ -160,14 +204,14 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 id="commissions-heading">Work with me</h2>
+            <h2 id="commissions-heading">Commissions are closed</h2>
           </div>
         </div>
 
         <div class="commission-box">
-          <p id="commissions-copy">I’m open to custom work in engineering design, 3D modeling, video editing, and mixed creative projects. Rates, turnaround, and scope depend on the request. The best way to start is to send a short message with your idea, references, expected deliverables, and your target deadline.</p>
+          <p id="commissions-copy">Check back here for availability or send me a message through the links below.</p>
 
-          <div class="process" id="commissions-process">
+          <div class="process" id="commissions-process" hidden>
             <span><span class="step-num">1</span>Send the idea</span>
             <span><span class="step-num">2</span>Share references</span>
             <span><span class="step-num">3</span>Get scope + rate</span>
@@ -259,6 +303,6 @@
   </div>
 
   <script src="js/data.js"></script>
-  <script src="js/main.js?v=20270102"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
