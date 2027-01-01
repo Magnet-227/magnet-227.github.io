@@ -52,7 +52,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
     // Keep native fragment navigation and browser history.
 
-    if (targetId === '#top') {
+    if (targetId === '#hero') {
       setTimeout(glowHeroImage, 450);
     } else {
       setTimeout(() => glowSection(target), 450);
@@ -132,19 +132,8 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     e.preventDefault();
     closeWorkModal();
-  } else if (e.key === 'Tab') {
-    const controls = [...dialog.querySelectorAll('button, a[href], video[controls], [tabindex="0"]')];
-    const first = controls[0];
-    const last = controls[controls.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      e.preventDefault();
-      first.focus();
-    }
   }
-});
+}, true);
 
 // Commission status & portrait behavior
 const heroPortrait = document.getElementById('hero-portrait');
