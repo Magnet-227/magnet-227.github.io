@@ -6,6 +6,13 @@
   font-weight: 700;
   font-display: swap;
 }
+/* Paragraphs on all pages and in project dialogs */
+p {
+  text-align: justify;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
 /* V3 opening poster */
 body[data-commissions="closed"] main { filter: none; }
 body[data-commissions="closed"] main > section:not(.intro-banner) { filter: saturate(.28); }
@@ -116,7 +123,6 @@ body[data-commissions="closed"] .intro-banner {
   color: #d0def0;
   line-height: 1.6;
   font-size: clamp(1rem, 1.25vw, 1.15rem);
-  text-wrap: balance;
 }
 .intro-bio strong { color: #fff; }
 .intro-scroll {
