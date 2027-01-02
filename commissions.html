@@ -1,4 +1,24 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Commissions — MAGNET227</title><link rel="icon" href="assets/img/logo.jpg"><link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/style.css?v=20270102"><link rel="stylesheet" href="css/responsive.css?v=20270102"><link rel="stylesheet" href="css/intro.css?v=3.1"></head><body data-commissions="closed" id="top"><header class="site-header">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commissions — MAGNET227</title>
+  <link rel="icon" href="assets/img/logo.jpg">
+  <meta name="description" content="Check availability for CAD modeling, design and video commissions and get in touch.">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css?v=20270102">
+  <link rel="stylesheet" href="css/responsive.css?v=20270102">
+  <link rel="stylesheet" href="css/intro.css?v=3.2">
+</head>
+
+<!-- Commission status is controlled at the top of js/data.js: 1 = open, 0 = closed. -->
+<body data-commissions="closed" id="top">
+  <div class="ambient"></div>
+  <div class="grid-noise"></div>
+
+  <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark">
@@ -12,8 +32,48 @@
         <a href="index.html#hero">Hub</a>
         <a href="about.html">About</a>
         <a href="pieces.html">Pieces</a>
-        <a href="commissions.html">Commissions</a>
+        <a aria-current="page" href="commissions.html">Commissions</a>
         <a href="links.html">Links</a>
       </nav>
     </div>
-  </header><main><section class="page-shell"><div class="wrap"><div class="section-head"><h1>Commissions</h1><a class="btn btn-secondary" href="index.html">Back to home</a></div><div class="commission-box"><p>Commissions are currently closed. Check back here for availability or message me through the links below.</p><div class="under-construction"><h2>Slots are closed</h2><p>You can still browse my work and send a message for future availability.</p></div></div></div></section></main><footer class="footer"><div class="wrap footer-card"><p>© <span id="year"></span> MAGNET227.</p><a href="index.html">Back to home</a></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+  </header>
+
+  <main>
+    <section class="page-shell" id="commissions">
+      <div class="wrap">
+        <div class="section-head">
+          <h1>Commissions</h1>
+        </div>
+
+        <div class="commission-box">
+          <h2 id="commissions-heading">Commissions are closed</h2>
+          <p id="commissions-copy">Check back here for availability or send me a message through the links below.</p>
+
+          <div class="process" id="commissions-process" hidden>
+            <span><span class="step-num">1</span>Send the idea</span>
+            <span><span class="step-num">2</span>Share references</span>
+            <span><span class="step-num">3</span>Get scope + rate</span>
+            <span><span class="step-num">4</span>Start the build</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="links.html">Get in touch</a>
+            <a class="btn btn-secondary" href="pieces.html">View my work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-card">
+        <p>© <span id="year">2027</span> MAGNET227. Built as a focused personal hub.</p>
+        <a href="index.html#hero">Back to hub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js?v=3.2"></script>
+</body>
+</html>

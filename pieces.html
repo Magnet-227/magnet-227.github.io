@@ -1,4 +1,24 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Selected pieces — MAGNET227</title><link rel="icon" href="assets/img/logo.jpg"><link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/style.css?v=20270102"><link rel="stylesheet" href="css/responsive.css?v=20270102"><link rel="stylesheet" href="css/intro.css?v=3.1"></head><body data-commissions="closed" id="top"><header class="site-header">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected pieces — MAGNET227</title>
+  <link rel="icon" href="assets/img/logo.jpg">
+  <meta name="description" content="Explore my compound machine and aircraft builds with CAD drawings, 3D prints and video.">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css?v=20270102">
+  <link rel="stylesheet" href="css/responsive.css?v=20270102">
+  <link rel="stylesheet" href="css/intro.css?v=3.2">
+</head>
+
+<!-- Commission status is controlled at the top of js/data.js: 1 = open, 0 = closed. -->
+<body data-commissions="closed" id="top">
+  <div class="ambient"></div>
+  <div class="grid-noise"></div>
+
+  <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark">
@@ -11,9 +31,83 @@
       <nav class="nav" aria-label="Main">
         <a href="index.html#hero">Hub</a>
         <a href="about.html">About</a>
-        <a href="pieces.html">Pieces</a>
+        <a aria-current="page" href="pieces.html">Pieces</a>
         <a href="commissions.html">Commissions</a>
         <a href="links.html">Links</a>
       </nav>
     </div>
-  </header><main><section class="page-shell"><div class="wrap"><div class="section-head"><h1>Selected pieces</h1><a class="btn btn-secondary" href="index.html">Back to home</a></div><div class="pieces-grid"><article class="piece feature"><div class="thumb"><img class="cad-preview" src="assets/img/cad-project-1-a.jpg" alt="Exploded view of the compound machine"></div><div class="piece-copy"><div class="micro">Featured build</div><h2>CAD / Design project samples</h2><p>Explore my CAD and 3D printing projects on the home page.</p></div></article><article class="piece"><div class="thumb"><div class="thumb-surface thumb-surface--motion"></div></div><div class="piece-copy"><div class="micro">Motion</div><h2>High-impact edit frame</h2><span class="open-proof">Coming soon</span></div></article></div></div></section></main><footer class="footer"><div class="wrap footer-card"><p>© <span id="year"></span> MAGNET227.</p><a href="index.html">Back to home</a></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+  </header>
+
+  <main>
+    <section class="page-shell" id="pieces">
+      <div class="wrap">
+        <div class="section-head">
+          <h1>Selected pieces</h1>
+        </div>
+
+        <div class="pieces-grid">
+          <article class="piece feature modal-trigger" id="prototype-card" data-modal="prototype" role="button" tabindex="0" aria-controls="work-modal" aria-haspopup="dialog">
+            <div class="thumb">
+              <img class="cad-preview" src="assets/img/cad-project-1-a.jpg" alt="Exploded view of the compound machine" loading="lazy">
+              <div class="thumb-label">CAD / Design</div>
+            </div>
+            <div class="piece-copy">
+              <div class="micro">Featured build</div>
+              <h2>CAD / Design project samples</h2>
+              <span class="open-proof">View project details</span>
+            </div>
+          </article>
+
+          <article class="piece side1 is-upcoming" id="motion-card">
+            <div class="thumb">
+              <div class="thumb-surface thumb-surface--motion"></div>
+              <div class="thumb-lines thumb-lines--motion"></div>
+              <div class="thumb-label">Video / Edit</div>
+            </div>
+            <div class="piece-copy">
+              <div class="micro">Motion</div>
+              <h2>High-impact edit frame</h2>
+              <span class="open-proof">Coming soon</span>
+            </div>
+          </article>
+
+          <article class="piece side2 is-upcoming" id="commission-card">
+            <div class="thumb">
+              <div class="thumb-surface thumb-surface--commission"></div>
+              <div class="thumb-lines thumb-lines--commission"></div>
+              <div class="thumb-label">Custom</div>
+            </div>
+            <div class="piece-copy">
+              <div class="micro">Commission</div>
+              <h2>Hybrid project sample</h2>
+              <span class="open-proof">Coming soon</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-card">
+        <p>© <span id="year">2027</span> MAGNET227. Built as a focused personal hub.</p>
+        <a href="index.html#hero">Back to hub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="work-modal" id="work-modal" aria-hidden="true">
+    <div class="work-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="work-modal-title" aria-describedby="work-modal-description">
+      <button class="work-modal-close" type="button" id="close-work-modal" aria-label="Close">×</button>
+      <h3 id="work-modal-title"></h3>
+      <p id="work-modal-description"></p>
+      <div class="work-modal-body" id="work-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js?v=3.2"></script>
+  <script src="js/pieces.js"></script>
+</body>
+</html>
